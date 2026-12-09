@@ -1,0 +1,22 @@
+{
+  "name": "notchpixel-hook",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that reports agent status to NotchPixel's local agent endpoint.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "2.4.6"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "notchpixel",
+    "agents"
+  ],
+  "license": "MIT"
+}
