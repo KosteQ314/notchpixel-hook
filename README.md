@@ -1,6 +1,6 @@
-# opencode-notchpixel
+# notchpixel-hook
 
-An OpenCode plugin that reports OpenCode's agent status to **NotchPixel**'s
+An OpenCode plugin that reports OpenCode's agent status to **[NotchPixel](https://notchpixel.com/)**'s
 Dynamic Island on Windows.
 
 NotchPixel's local agent endpoint receives one event at each stage:
